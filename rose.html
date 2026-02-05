@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Rose Day</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #ffb6c1, #ff4d6d);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .card {
+      background: white;
+      padding: 30px;
+      border-radius: 20px;
+      text-align: center;
+      width: 320px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    }
+
+    h1 {
+      color: #e60039;
+      margin-bottom: 10px;
+    }
+
+    p {
+      color: #444;
+      font-size: 16px;
+    }
+
+    .rose {
+      font-size: 60px;
+      margin: 20px 0;
+      animation: bounce 1.5s infinite;
+    }
+
+    @keyframes bounce {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-15px); }
+    }
+
+    input {
+      padding: 8px;
+      width: 90%;
+      margin-top: 10px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+    }
+
+    button {
+      margin-top: 15px;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 20px;
+      background: #e60039;
+      color: white;
+      font-size: 15px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #c40030;
+    }
+
+    .msg {
+      margin-top: 15px;
+      color: #e60039;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <h1>🌹 Happy Rose Day 🌹</h1>
+    <p>Oru rose madhiri neeyum romba special 💖</p>
+
+    <div class="rose">🌹</div>
+
+    <input type="text" id="name" placeholder="Un per ezhuthu..." />
+
+    <button onclick="giveRose()">Accept My Rose</button>
+
+    <div class="msg" id="message"></div>
+  </div>
+
+  <script>
+    function giveRose() {
+      let name = document.getElementById("name").value;
+
+      if (name === "") {
+        document.getElementById("message").innerText =
+          "Per sollu… appuram dhan rose 🌹";
+      } else {
+        document.getElementById("message").innerText =
+          "🌹 " + name + ", indha rose unakku mattum 💕";
+      }
+    }
+  </script>
+
+</body>
+</html>
